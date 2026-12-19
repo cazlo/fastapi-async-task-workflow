@@ -1,4 +1,4 @@
-FROM python:3.13-bookworm AS py-build
+FROM python:3.13-bookworm@sha256:fde2524821fe198b3faf538f9857a50f511601eca65d8a2fa1517dc0565aa25f AS py-build
 
 ENV DEBIAN_FRONTEND noninteractive
 
